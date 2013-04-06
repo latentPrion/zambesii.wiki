@@ -1,1 +1,1 @@
-Welcome to the zambezii wiki!
+Welcome to the Zambesii wiki!
