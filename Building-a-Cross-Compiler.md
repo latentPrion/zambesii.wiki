@@ -118,4 +118,4 @@ GCC has a lot of options. Run `$SRC/gcc-VERSION/configure --help` to get an idea
 
 If all went well, `~$PREFIX/bin/$TARGET-gcc --version` should print out some info about your cross-compiler.
 
-Now you can move on to building the Zambesii kernel: see build.md in this repository.
+Now you can move on to [building the Zambesii kernel](https://github.com/latentPrion/zambesii/wiki/Building-Zambesii).
