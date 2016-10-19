@@ -11,7 +11,7 @@ Note: This document corresponds to docs/build.md in the repo, and may or may not
 # Prerequisites<a id="orgheadline1"></a>
 
 -   Git
--   A GCC cross-compiler configured for i586-elf target
+-   A GCC cross-compiler configured for i586-elf target – See [Building a Cross Compiler](https://github.com/latentPrion/zambesii/wiki/Building-a-Cross-Compiler) for instructions
 -   cdrtools or cdrkit
 
 For the BSDs and other \*nixen you'll also need GNU Make and Bash.
