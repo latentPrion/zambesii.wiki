@@ -37,7 +37,7 @@ Now point $PREFIX at your toolchain directory:
 
 A working GNU cross-compiler toolchain needs 5 packages:
 
--   Binutils: <http://ftp.gnu.org/gnu/binutils/>
+-   Binutils: <ftp://ftp.gnu.org/gnu/binutils/>
 -   GCC: <ftp://ftp.gnu.org/gnu/gcc/>
 -   GMP: <ftp://ftp.gnu.org/gnu/gmp/>
 -   MPC: <ftp://ftp.gnu.org/gnu/mpc/>
